@@ -17,6 +17,8 @@ public class A02_Swap_Two_Numbers {
 
         System.out.println("After Swapping...");
         System.out.println("a : "+a+" b : "+b);
+
+        sc.close();
     }
     
 }
