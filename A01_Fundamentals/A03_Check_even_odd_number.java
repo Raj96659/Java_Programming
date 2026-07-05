@@ -15,6 +15,7 @@ public class A03_Check_even_odd_number {
         {
             System.out.println(n+" is odd number.");
         }
+        sc.close();
     }
     
 }
