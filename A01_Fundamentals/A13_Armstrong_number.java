@@ -8,16 +8,22 @@ public class A13_Armstrong_number {
         int n = sc.nextInt();
         int original = n;
         int count = Integer.toString(Math.abs(n)).length();
-        int Arm = 0;
+        int arm = 0;
+
+        if (n < 0) {
+            System.out.println("Negative numbers cannot be Armstrong numbers.");
+            sc.close();
+            return;
+        }
 
         while(n>0)
         {
             int r = n % 10;
-            Arm = Arm + (int)Math.pow(r,count);
+            arm = arm + (int)Math.pow(r,count);
             n = n / 10;
         }
 
-        if(Arm==original)
+        if(arm==original)
         {
             System.out.println(original+" is Armstrong Number");
         }
