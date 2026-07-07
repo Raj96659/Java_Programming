@@ -24,7 +24,7 @@ public class A04_Find_second_smallest_element {
                 sec_smallest = smallest;
                 smallest = arr[i];
             }
-            else if(arr[i] > sec_smallest && arr[i]!=smallest)
+            else if(arr[i] < sec_smallest && arr[i]!=smallest)
             {
                 sec_smallest = arr[i];
             }
