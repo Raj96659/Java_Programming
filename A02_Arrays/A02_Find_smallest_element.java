@@ -23,7 +23,7 @@ public class A02_Find_smallest_element {
                 arrMin = arr[i];
             }
         }
-        System.out.println("Maximum element from array is : "+arrMin);
+        System.out.println("Minimum element from array is : "+arrMin);
 
         sc.close();
     }
